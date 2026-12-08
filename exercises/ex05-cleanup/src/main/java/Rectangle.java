@@ -8,12 +8,12 @@ public class Rectangle {
   /**
    * Creates a rectangle with the given dimensions.
    *
-   * @param width the width of the rectangle
-   * @param height the height of the rectangle
+   * @param w the width of the rectangle
+   * @param h the height of the rectangle
    */
-  public Rectangle(double width, double height) {
-    this.width = width;
-    this.height = height;
+  public Rectangle(double w, double h) {
+    this.width = w;
+    this.height = h;
   }
 
   /**

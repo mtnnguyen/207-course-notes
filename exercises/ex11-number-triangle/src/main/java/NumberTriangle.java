@@ -176,7 +176,7 @@ public class NumberTriangle {
 
     String line = br.readLine();
     while (line != null) {
-      String[] numbers = line.trim().split(" ");
+      String[] numbers = line.split(" ");
       NumberTriangle[] currentRow = new NumberTriangle[numbers.length];
       for (int i = 0; i < numbers.length; i++) {
         currentRow[i] = new NumberTriangle(Integer.parseInt(numbers[i]));
